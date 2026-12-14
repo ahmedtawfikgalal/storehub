@@ -4,7 +4,10 @@ function App() {
 
   return (
   <>
-  <h1>StoreHub</h1>
+  <div className="container p-4">
+  <h1 className="text-primary">StoreHub</h1>
+  </div>
+
   </>
   )
 }
