@@ -1,13 +1,10 @@
-
+import Navbar from "./components/Navbar"
 
 function App() {
 
   return (
   <>
-  <div className="container p-4">
-  <h1 className="text-primary">StoreHub</h1>
-  </div>
-
+<Navbar/>
   </>
   )
 }
