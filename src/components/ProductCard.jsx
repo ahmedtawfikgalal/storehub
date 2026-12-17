@@ -1,3 +1,5 @@
+import {formatPrice} from "../utils/format";
+
 const ProductCard = ({ product }) => {
   const { title, price, thumbnail, category } = product;
   return (
@@ -6,7 +8,7 @@ const ProductCard = ({ product }) => {
       <div className="card-body">
         <span className="badge bg-secondary">{category}</span>
         <h5 className="card-title">{title}</h5>
-        <p className="card-text">${price}</p>
+        <p className="card-text">{formatPrice(price)}</p>
         <button type="button" className="btn btn-primary">
           Add to cart
         </button>
