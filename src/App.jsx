@@ -1,19 +1,17 @@
-import Navbar from "./components/Navbar"
-import { products } from "./data/products"
+import Navbar from "./components/Navbar";
+import { products } from "./data/products";
 
-import ProductCard from "./components/ProductCard"
-
+import ProductGrid from "./components/ProductGrid";
 
 function App() {
-
   return (
-  <>
-<Navbar/>
-<div className="container mt-4" style={{maxWidth:"300px"}}>
-  <ProductCard product={products[5]}/>
-</div>
-  </>
-  )
+    <>
+      <Navbar />
+      <main className="container mt-4">
+       <ProductGrid products={products}/>
+      </main>
+    </>
+  );
 }
 
-export default App
+export default App;
